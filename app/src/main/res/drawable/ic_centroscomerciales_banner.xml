@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="400dp"
+    android:height="200dp"
+    android:viewportWidth="48"
+    android:viewportHeight="24">
+
+    <!-- Fondo morado -->
+    <path
+        android:fillColor="@color/purple_500"
+        android:pathData="M0,0h48v24h-48z" />
+
+    <!-- Edificio grande -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M10,7h28v11h-28z" />
+
+    <!-- Puerta central -->
+    <path
+        android:fillColor="@color/purple_700"
+        android:pathData="M21,13h6v5h-6z" />
+
+    <!-- Ventanas -->
+    <path
+        android:fillColor="@color/purple_200"
+        android:pathData="M13,9h4v3h-4zM31,9h4v3h-4z" />
+</vector>

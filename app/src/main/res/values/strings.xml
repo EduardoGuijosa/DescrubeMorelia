@@ -1,0 +1,59 @@
+<resources>
+    <!-- 🌆 Nombre general de la app -->
+    <string name="app_name">Descubre Morelia</string>
+
+    <!-- ☕ Categoría: Cafeterías -->
+    <string name="cafe_europa_title">Café Europa</string>
+    <string name="cafe_europa_subtitle">El sabor de Morelia en cada taza</string>
+    <string name="cafe_europa_details">Ubicado en el corazón del centro histórico, Café Europa es un punto de encuentro tradicional para disfrutar de café artesanal y postres típicos morelianos.</string>
+
+    <string name="cafe_neo_title">Café Neo</string>
+    <string name="cafe_neo_subtitle">Ambiente moderno y acogedor</string>
+    <string name="cafe_neo_details">Ideal para trabajar o pasar el rato con amigos, Café Neo ofrece una gran variedad de bebidas frías, calientes y repostería casera.</string>
+
+   <!-- <string name="cafe_oscuro_title">Café Oscuro</string>
+    <string name="cafe_oscuro_subtitle">Pasión por el café local</string>
+    <string name="cafe_oscuro_details">Con un ambiente íntimo y una selección de granos morelianos, Café Oscuro es perfecto para los amantes del café de especialidad.</string>
+    -->
+
+
+    <!-- 🍽️ Categoría: Restaurantes -->
+    <string name="restaurant_los_mirasoles_title">Los Mirasoles</string>
+    <string name="restaurant_los_mirasoles_subtitle">Alta cocina michoacana</string>
+    <string name="restaurant_los_mirasoles_details">Restaurante emblemático de Morelia que fusiona la tradición michoacana con toques gourmet, ubicado en una casona colonial.</string>
+
+    <string name="restaurant_san_miguelito_title">San Miguelito</string>
+    <string name="restaurant_san_miguelito_subtitle">Magia, arte y sabor</string>
+    <string name="restaurant_san_miguelito_details">Conocido por su decoración única y su menú típico, San Miguelito es una experiencia cultural y gastronómica imperdible.</string>
+
+   <!-- <string name="restaurant_luna_title">Luna Itzel</string>
+    <string name="restaurant_luna_subtitle">Vista panorámica y cocina internacional</string>
+    <string name="restaurant_luna_details">Un restaurante en la terraza del Hotel Los Juaninos, ideal para disfrutar de la Catedral iluminada mientras cenas.</string>
+    -->
+
+
+    <!-- 🌳 Categoría: Parques -->
+    <string name="parque_cuauhtemoc_title">Bosque Cuauhtémoc</string>
+    <string name="parque_cuauhtemoc_subtitle">El pulmón verde de Morelia</string>
+    <string name="parque_cuauhtemoc_details">Espacio natural ideal para caminar, correr o descansar en familia. Alberga museos y esculturas históricas.</string>
+
+    <string name="parque_villahermosa_title">Parque Villalongín</string>
+    <string name="parque_villahermosa_subtitle">Historia y tranquilidad</string>
+    <string name="parque_villahermosa_details">Uno de los lugares más emblemáticos de Morelia, famoso por la Fuente de las Tarascas y su conexión con el acueducto.</string>
+
+
+    <!-- 🛍️ Categoría: Centros Comerciales -->
+    <string name="mall_espacio_title">Espacio Las Américas</string>
+    <string name="mall_espacio_subtitle">Moda, cine y diversión</string>
+    <string name="mall_espacio_details">El centro comercial más grande de Morelia, con tiendas, restaurantes, cine y actividades para toda la familia.</string>
+
+    <string name="mall_altaria_title">Paseo Altozano</string>
+    <string name="mall_altaria_subtitle">Estilo y vistas espectaculares</string>
+    <string name="mall_altaria_details">Ubicado en la zona sur de la ciudad, ofrece boutiques exclusivas, gastronomía internacional y una vista panorámica de Morelia.</string>
+
+    <string name="mall_paseo_title">Paseo Morelia</string>
+    <string name="mall_paseo_subtitle">El clásico de siempre</string>
+    <string name="mall_paseo_details">Centro comercial tradicional con una amplia variedad de tiendas, cafeterías y servicios, muy visitado por locales.</string>
+
+    <string name="back_button">Back</string>
+</resources>

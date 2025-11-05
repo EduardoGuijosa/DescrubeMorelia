@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="128dp"
+    android:height="128dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Fondo estilo árbol -->
+    <path
+        android:fillColor="@color/green_500"
+        android:pathData="M12,2C10.34,2 9,3.34 9,5c0,0.37 0.08,0.72 0.21,1.05C7.64,6.32 6.5,7.66 6.5,9.25c0,0.81 0.33,1.55 0.86,2.09C6.55,11.7 6,12.59 6,13.6C6,15.37 7.57,16.94 9.34,16.94h1.16v4.06h3v-4.06h1.16c1.77,0 3.34-1.57 3.34-3.34c0-1.01-0.55-1.9-1.36-2.26C16.67,10.8 17,10.06 17,9.25c0-1.59-1.14-2.93-2.71-3.2C14.92,5.72 15,5.37 15,5C15,3.34 13.66,2 12,2z"/>
+</vector>
