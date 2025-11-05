@@ -1,9 +1,5 @@
 package com.example.descrubemorelia.ui
 
-// ===================================================
-// 🔹 IMPORTACIONES Y SU FUNCIÓN
-// ===================================================
-
 import androidx.lifecycle.ViewModel               // Clase base para ViewModels (gestiona la lógica y estado)
 import com.example.descrubemorelia.data.LocalRecommendationsDataProvider // Fuente local de datos (lista de lugares)
 import com.example.descrubemorelia.data.Recommendation                   // Modelo de datos: una recomendación
@@ -11,25 +7,16 @@ import kotlinx.coroutines.flow.MutableStateFlow     // Flujo mutable que mantien
 import kotlinx.coroutines.flow.StateFlow            // Versión inmutable (para exponer el estado a la UI)
 import kotlinx.coroutines.flow.update               // Permite actualizar el valor del flujo de forma segura
 
-
-// ===================================================
-// 🧠 ViewModel principal de la app
-// ===================================================
-
 /**
  * ViewModel para la app Descubre Morelia.
  * Gestiona el estado de la interfaz (lista de lugares, lugar actual y navegación).
  */
 class RecommendationsViewModel : ViewModel() {
-
-    // ---------------------------------------------------
-    // 🔸 _uiState: flujo privado que guarda el estado interno de la interfaz
-    // ---------------------------------------------------
+    // _uiState: flujo privado que guarda el estado interno de la interfaz
     private val _uiState = MutableStateFlow(
         RecommendationsUiState(
             // Se inicializa con la lista completa de recomendaciones
             recommendationsList = LocalRecommendationsDataProvider.getRecommendations(),
-
             // Define cuál será la recomendación actual por defecto (la primera o la de respaldo)
             currentRecommendation = LocalRecommendationsDataProvider.getRecommendations().getOrElse(0) {
                 LocalRecommendationsDataProvider.defaultRecommendation
@@ -37,13 +24,8 @@ class RecommendationsViewModel : ViewModel() {
         )
     )
 
-    // 🔹 uiState: versión pública y de solo lectura del estado
+    // uiState: versión pública y de solo lectura del estado
     val uiState: StateFlow<RecommendationsUiState> = _uiState
-
-
-    // ===================================================
-    // 🟢 FUNCIONES DEL VIEWMODEL
-    // ===================================================
 
     /**
      * Cambia la recomendación actualmente seleccionada
@@ -77,11 +59,7 @@ class RecommendationsViewModel : ViewModel() {
     }
 }
 
-
-// ===================================================
-// 📦 DATA CLASS: Estado completo de la interfaz
-// ===================================================
-
+// DATA CLASS: Estado completo de la interfaz
 /**
  * Estado de la interfaz de la app Descubre Morelia.
  * Representa lo que se está mostrando actualmente.
