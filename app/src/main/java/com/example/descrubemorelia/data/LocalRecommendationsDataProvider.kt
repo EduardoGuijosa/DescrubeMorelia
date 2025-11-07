@@ -111,7 +111,6 @@ object LocalRecommendationsDataProvider {
 }
 
 /**
- *
  * Qué hace:
  * Este archivo define un proveedor local de datos (sin conexión a internet).
  * Contiene una lista de lugares de la ciudad de Morelia, organizada por categorías.
