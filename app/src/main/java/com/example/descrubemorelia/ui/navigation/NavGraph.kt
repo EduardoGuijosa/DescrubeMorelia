@@ -42,9 +42,7 @@ fun AppNavHost(
             )
         }
 
-        // -------------------------------------------------------
         // Ruta: "list/{category}" (lista filtrada por categoría)
-        // -------------------------------------------------------
         composable("list/{category}") { backStackEntry ->
             // Obtiene el argumento "category" desde los argumentos del backStackEntry.
             // Si no existe, usamos cadena vacía por seguridad.
@@ -68,9 +66,7 @@ fun AppNavHost(
             )
         }
 
-        // -------------------------------------------------------
         // Ruta: "detail/{id}" (pantalla de detalle de una recomendación)
-        // -------------------------------------------------------
         composable("detail/{id}") { backStackEntry ->
             // Recupera el argumento "id" como String y lo convierte a Int (si es posible).
             // Si falla la conversión, recommendationId será null.
@@ -95,9 +91,6 @@ fun AppNavHost(
 }
 
 /*
------------------------------------------
-BLOQUE EXPLICATIVO (qué hace y cómo se relaciona)
------------------------------------------
 
 Qué hace este archivo
 - Define el grafo de navegación de la app (las rutas / pantallas y cómo se enlazan).

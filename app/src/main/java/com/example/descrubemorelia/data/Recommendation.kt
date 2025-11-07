@@ -30,21 +30,20 @@ data class Recommendation(
 )
 
 /*
----------------------------------------------------------
-📘 Cómo funciona esta clase en la app Descubre Morelia
----------------------------------------------------------
 
-🔹 Esta clase es el modelo de datos principal. Representa cada "recomendación" o lugar de interés.
+Cómo funciona esta clase en la app Descubre Morelia
 
-🔹 Cada campo apunta a recursos (strings o drawables) definidos en los archivos XML dentro de res/.
+Esta clase es el modelo de datos principal. Representa cada "recomendación" o lugar de interés.
 
-🔹 Los objetos de tipo Recommendation se crean en la clase LocalRecommendationsDataProvider,
+Cada campo apunta a recursos (strings o drawables) definidos en los archivos XML dentro de res/.
+
+Los objetos de tipo Recommendation se crean en la clase LocalRecommendationsDataProvider,
    que actúa como una base de datos local estática.
 
-🔹 El ViewModel (RecommendationsViewModel) usa estos objetos para mostrar la información
+El ViewModel (RecommendationsViewModel) usa estos objetos para mostrar la información
    en las pantallas de lista y detalle de la app.
 
 Ejemplo visual del flujo:
-  📦 Recommendation → 🧠 RecommendationsViewModel → 🎨 Pantalla de Lista / Detalle (UI Compose)
+ Recommendation → RecommendationsViewModel → Pantalla de Lista / Detalle (UI Compose)
 */
 

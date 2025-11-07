@@ -1,9 +1,5 @@
 package com.example.descrubemorelia.ui
 
-// ===============================
-// 🔹 IMPORTACIONES EXPLICADAS 🔹
-// ===============================
-
 // Importa funciones y componentes de Jetpack Compose.
 import androidx.compose.foundation.layout.fillMaxSize  // Permite que un elemento ocupe todo el tamaño disponible.
 import androidx.compose.material3.MaterialTheme        // Define el tema visual (colores, tipografía, formas).
@@ -21,42 +17,33 @@ import androidx.navigation.navArgument                  // Permite declarar los 
 // Importa el proveedor local de datos con las recomendaciones (datos estáticos).
 import com.example.descrubemorelia.data.LocalRecommendationsDataProvider
 
-// Importa las pantallas composables que se usarán en la navegación.
-import com.example.descrubemorelia.ui.RecommendationDetailScreen
-
-
-// ==========================================
-// 🔸 FUNCIÓN PRINCIPAL DE LA APP (COMPOSABLE)
-// ==========================================
+// FUNCIÓN PRINCIPAL DE LA APP (COMPOSABLE)
 @Composable
 fun DescubreMoreliaApp() {
-    // 🔹 Crea un controlador de navegación (NavController)
+    // Crea un controlador de navegación (NavController)
     // Se encarga de gestionar el historial de pantallas (backstack)
     val navController = rememberNavController()
 
-    // 🔹 Obtiene una instancia del ViewModel que maneja la lógica y estado de la app
+    // Obtiene una instancia del ViewModel que maneja la lógica y estado de la app
     val viewModel: RecommendationsViewModel = viewModel()
 
-    // 🔹 Obtiene el estado actual (UIState) desde el ViewModel en forma observable
+    // Obtiene el estado actual (UIState) desde el ViewModel en forma observable
     // collectAsState() convierte el flujo en un estado de Compose que se actualiza automáticamente.
     val uiState = viewModel.uiState.collectAsState().value
 
-    // 🔹 Surface crea un fondo visual (con color del tema) y define el área donde se mostrará el contenido.
+    // Surface crea un fondo visual (con color del tema) y define el área donde se mostrará el contenido.
     Surface(
         modifier = Modifier.fillMaxSize(),                 // Hace que la superficie ocupe toda la pantalla
         color = MaterialTheme.colorScheme.background        // Usa el color de fondo del tema Material3
     ) {
-        // ================================
-        // 🔹 NAVHOST — CONTROLADOR DE RUTAS
-        // ================================
+
+        // NAVHOST — CONTROLADOR DE RUTAS
         NavHost(
             navController = navController,     // Controlador que administra la navegación
             startDestination = "recommendation_list" // Ruta inicial (pantalla principal)
         ) {
 
-            // --------------------------------------------------------
-            // 🟢 PANTALLA 1: Lista de recomendaciones ("recommendation_list")
-            // --------------------------------------------------------
+            // PANTALLA 1: Lista de recomendaciones ("recommendation_list")
             composable("recommendation_list") {
                 // Muestra la lista de recomendaciones usando el estado del ViewModel.
                 RecommendationListScreen(
@@ -71,9 +58,7 @@ fun DescubreMoreliaApp() {
                 )
             }
 
-            // --------------------------------------------------------
             // 🟣 PANTALLA 2: Detalle de recomendación ("recommendation_detail/{recommendationId}")
-            // --------------------------------------------------------
             composable(
                 route = "recommendation_detail/{recommendationId}",  // Ruta con argumento dinámico (ID)
                 arguments = listOf(

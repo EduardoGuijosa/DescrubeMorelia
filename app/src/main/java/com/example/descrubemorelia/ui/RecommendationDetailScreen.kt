@@ -1,9 +1,5 @@
 package com.example.descrubemorelia.ui
 
-// ===================================================
-// 🔹 IMPORTACIONES Y SU FUNCIÓN EN ESTE ARCHIVO
-// ===================================================
-
 import androidx.compose.foundation.Image               // Para mostrar imágenes
 import androidx.compose.foundation.layout.*             // Para organizar elementos (Column, Spacer, Padding, etc.)
 import androidx.compose.material3.*                    // Componentes visuales Material 3 (Scaffold, TopAppBar, Text, etc.)
@@ -16,11 +12,7 @@ import androidx.compose.ui.unit.dp                       // Define medidas en �
 import com.example.descrubemorelia.R                    // Accede a los recursos del proyecto (imágenes, textos)
 import com.example.descrubemorelia.data.Recommendation  // Modelo de datos con la información de cada recomendación
 
-
-// ===================================================
 // 📄 PANTALLA DE DETALLE — RecommendationDetailScreen()
-// ===================================================
-
 /**
  * Pantalla que muestra los detalles de una recomendación (ejemplo: una cafetería específica).
  *
@@ -34,13 +26,11 @@ fun RecommendationDetailScreen(
     onBackPressed: () -> Unit        // Acción que se ejecuta al presionar el botón “Atrás”
 ) {
 
-    // ===================================================
-    // 🧱 Scaffold: estructura base de pantalla
+    // Scaffold: estructura base de pantalla
     // Incluye una barra superior (TopAppBar) y un cuerpo (content)
-    // ===================================================
     Scaffold(
         topBar = {
-            // 🔹 Barra superior con título y botón de regreso
+            // Barra superior con título y botón de regreso
             TopAppBar(
                 title = {
                     // Muestra el título de la recomendación (extraído de resources)
@@ -58,9 +48,7 @@ fun RecommendationDetailScreen(
             )
         }
     ) { paddingValues ->
-        // ===================================================
         // 🧩 Contenido principal debajo de la barra superior
-        // ===================================================
         Column(
             modifier = Modifier
                 .fillMaxSize()               // Ocupa toda la pantalla

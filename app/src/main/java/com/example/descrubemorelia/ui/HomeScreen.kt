@@ -1,9 +1,5 @@
 package com.example.descrubemorelia.ui
 
-// ===================================================
-// 🔹 IMPORTACIONES Y SU FUNCIÓN EN ESTE ARCHIVO
-// ===================================================
-
 import androidx.compose.foundation.Image                    // Para mostrar imágenes (banners e íconos)
 import androidx.compose.foundation.clickable                // Permite que un elemento responda a clics
 import androidx.compose.foundation.layout.*                 // Contiene herramientas para organizar vistas (Column, Row, Box)
@@ -22,10 +18,7 @@ import androidx.compose.ui.unit.dp                           // Define medidas e
 import com.example.descrubemorelia.R                        // Acceso a los recursos del proyecto (imágenes, strings)
 import com.example.descrubemorelia.data.Recommendation      // Import de modelo (no se usa directamente aquí pero está disponible)
 
-
-// ===================================================
 // 🏠 PANTALLA PRINCIPAL — HomeScreen()
-// ===================================================
 
 /**
  * Pantalla principal de la app Descubre Morelia.
@@ -38,10 +31,8 @@ import com.example.descrubemorelia.data.Recommendation      // Import de modelo 
 fun HomeScreen(
     onCategorySelected: (String) -> Unit // Callback para manejar la navegación al seleccionar una categoría
 ) {
-    // ===========================================
-    // 🔸 Lista de categorías a mostrar
+    // Lista de categorías a mostrar
     // Cada categoría tiene nombre, ícono y banner
-    // ===========================================
     val categories = listOf(
         CategoryItem(
             name = "Cafeterías",
@@ -65,10 +56,8 @@ fun HomeScreen(
         )
     )
 
-    // ===========================================
-    // 🔹 Lista desplazable (LazyColumn)
+    // Lista desplazable (LazyColumn)
     // Muestra una tarjeta por cada categoría
-    // ===========================================
     LazyColumn(
         modifier = Modifier
             .fillMaxSize()     // Ocupa toda la pantalla
@@ -86,11 +75,7 @@ fun HomeScreen(
     }
 }
 
-
-// ===================================================
 // 🔸 TARJETA VISUAL — CategoryCard()
-// ===================================================
-
 /**
  * Composable que representa una tarjeta visual de categoría.
  *
@@ -155,11 +140,7 @@ fun CategoryCard(
     }
 }
 
-
-// ===================================================
-// 🧱 MODELO DE DATOS — CategoryItem
-// ===================================================
-
+// MODELO DE DATOS — CategoryItem
 /**
  * Clase simple que representa una categoría mostrada en la pantalla de inicio.
  *

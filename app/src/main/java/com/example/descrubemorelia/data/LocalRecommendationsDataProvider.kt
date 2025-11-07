@@ -2,11 +2,9 @@ package com.example.descrubemorelia.data
 
 // Importa los recursos del proyecto (imágenes y textos definidos en res/)
 import com.example.descrubemorelia.R
-// Importa la clase Recommendation, que define el modelo de datos para cada lugar
-import com.example.descrubemorelia.data.Recommendation
 
 /**
- * 📍 Proveedor local de datos para la app Descubre Morelia.
+ * Proveedor local de datos para la app Descubre Morelia.
  *
  * Este objeto actúa como una "base de datos local" simulada,
  * almacenando una lista estática con recomendaciones de lugares
@@ -16,7 +14,7 @@ import com.example.descrubemorelia.data.Recommendation
  */
 object LocalRecommendationsDataProvider {
 
-    // 🟢 Recomendación por defecto (la primera de la lista)
+    // Recomendación por defecto (la primera de la lista)
     val defaultRecommendation = getRecommendations()[0]
 
     /**
@@ -30,13 +28,8 @@ object LocalRecommendationsDataProvider {
      */
     fun getRecommendations(): List<Recommendation> {
 
-        // 🔸 Retorna una lista inmutable de objetos Recommendation
+        // Retorna una lista inmutable de objetos Recommendation
         return listOf(
-
-            // ======================
-            // ☕ --- CAFETERÍAS ---
-            // ======================
-
             Recommendation(
                 id = 1, // Identificador único
                 titleResourceId = R.string.cafe_europa_title, // Título desde strings.xml
@@ -56,11 +49,6 @@ object LocalRecommendationsDataProvider {
                 detailsResourceId = R.string.cafe_neo_details,
                 category = "Cafeterías"
             ),
-
-            // ======================
-            // 🌳 --- PARQUES ---
-            // ======================
-
             Recommendation(
                 id = 3,
                 titleResourceId = R.string.parque_cuauhtemoc_title,
@@ -80,11 +68,6 @@ object LocalRecommendationsDataProvider {
                 detailsResourceId = R.string.parque_villahermosa_details,
                 category = "Parques"
             ),
-
-            // ======================
-            // 🍽️ --- RESTAURANTES ---
-            // ======================
-
             Recommendation(
                 id = 5,
                 titleResourceId = R.string.restaurant_san_miguelito_title,
@@ -104,11 +87,6 @@ object LocalRecommendationsDataProvider {
                 detailsResourceId = R.string.restaurant_los_mirasoles_details,
                 category = "Restaurantes"
             ),
-
-            // ======================
-            // 🏬 --- CENTROS COMERCIALES ---
-            // ======================
-
             Recommendation(
                 id = 7,
                 titleResourceId = R.string.mall_paseo_title,
@@ -133,18 +111,17 @@ object LocalRecommendationsDataProvider {
 }
 
 /**
- * 🧩 RESUMEN GENERAL:
  *
- * 📘 Qué hace:
+ * Qué hace:
  * Este archivo define un proveedor local de datos (sin conexión a internet).
  * Contiene una lista de lugares de la ciudad de Morelia, organizada por categorías.
  *
- * ⚙️ Cómo funciona:
+ * Cómo funciona:
  * - La función getRecommendations() devuelve una lista de objetos Recommendation.
  * - Cada objeto Recommendation se asocia con recursos gráficos y textuales definidos en res/.
  * - La propiedad defaultRecommendation da un lugar inicial por defecto.
  *
- * 🔗 Relación con otras clases:
+ * Relación con otras clases:
  * - Usado por: RecommendationsViewModel → obtiene los datos para la interfaz.
  * - Mostrado en: RecommendationListScreen y RecommendationDetailScreen.
  * - Permite seguir el patrón MVVM (Modelo - Vista - ViewModel),

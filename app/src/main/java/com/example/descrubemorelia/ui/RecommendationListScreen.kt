@@ -1,9 +1,5 @@
 package com.example.descrubemorelia.ui
 
-// ===================================================
-// 🔹 IMPORTACIONES Y SU FUNCIÓN
-// ===================================================
-
 import androidx.compose.foundation.Image              // Permite mostrar imágenes en pantalla
 import androidx.compose.foundation.clickable          // Permite que un elemento sea clickeable (tap)
 import androidx.compose.foundation.layout.*           // Proporciona estructuras de diseño (Column, Row, Spacer, etc.)
@@ -20,10 +16,7 @@ import androidx.compose.ui.unit.dp                     // Define medidas en “d
 import com.example.descrubemorelia.data.Recommendation // Modelo de datos que representa una recomendación
 
 
-// ===================================================
-// 📄 RecommendationListScreen()
 // Pantalla que muestra una lista de recomendaciones
-// ===================================================
 
 @OptIn(ExperimentalMaterial3Api::class) // Se usa porque TopAppBar es experimental en Material3
 @Composable
@@ -41,10 +34,7 @@ fun RecommendationListScreen(
             )
         }
     ) { paddingValues ->
-
-        // ===================================================
-        // 🧱 LazyColumn — Lista vertical que muestra las recomendaciones
-        // ===================================================
+        //LazyColumn — Lista vertical que muestra las recomendaciones
         LazyColumn(
             modifier = Modifier
                 .fillMaxSize()              // Ocupa todo el espacio disponible
@@ -63,11 +53,8 @@ fun RecommendationListScreen(
     }
 }
 
-
-// ===================================================
-// 📄 RecommendationCard()
+// RecommendationCard()
 // Muestra una tarjeta individual con la info del lugar
-// ===================================================
 @Composable
 fun RecommendationCard(
     recommendation: Recommendation,  // Datos de la recomendación actual
