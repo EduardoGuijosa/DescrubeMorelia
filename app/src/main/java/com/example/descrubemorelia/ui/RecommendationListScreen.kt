@@ -6,7 +6,6 @@ import androidx.compose.foundation.layout.*           // Proporciona estructuras
 import androidx.compose.foundation.lazy.LazyColumn    // Lista vertical eficiente (solo renderiza lo visible)
 import androidx.compose.material3.*                   // Componentes visuales basados en Material Design 3
 import androidx.compose.runtime.Composable             // Permite definir funciones @Composable (UI declarativa)
-import androidx.compose.ui.Alignment                  // Alineación de elementos en layouts
 import androidx.compose.ui.Modifier                    // Modificadores para tamaño, padding, etc.
 import androidx.compose.ui.layout.ContentScale         // Controla cómo la imagen se adapta al contenedor
 import androidx.compose.ui.res.painterResource         // Carga imágenes desde los recursos (drawable)

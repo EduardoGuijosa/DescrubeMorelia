@@ -12,7 +12,7 @@ import androidx.compose.ui.unit.dp                       // Define medidas en �
 import com.example.descrubemorelia.R                    // Accede a los recursos del proyecto (imágenes, textos)
 import com.example.descrubemorelia.data.Recommendation  // Modelo de datos con la información de cada recomendación
 
-// 📄 PANTALLA DE DETALLE — RecommendationDetailScreen()
+// PANTALLA DE DETALLE — RecommendationDetailScreen()
 /**
  * Pantalla que muestra los detalles de una recomendación (ejemplo: una cafetería específica).
  *

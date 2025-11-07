@@ -58,7 +58,7 @@ fun DescubreMoreliaApp() {
                 )
             }
 
-            // 🟣 PANTALLA 2: Detalle de recomendación ("recommendation_detail/{recommendationId}")
+            // PANTALLA 2: Detalle de recomendación ("recommendation_detail/{recommendationId}")
             composable(
                 route = "recommendation_detail/{recommendationId}",  // Ruta con argumento dinámico (ID)
                 arguments = listOf(
